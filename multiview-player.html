@@ -582,11 +582,6 @@
     function makeEmbedUrl(id) {
       const url = new URL(`https://play.sooplive.com/${encodeURIComponent(id)}/embed`);
 
-      url.searchParams.set("quality", "1080p");
-      url.searchParams.set("resolution", "1080p");
-      url.searchParams.set("preferredQuality", "1080p");
-      url.searchParams.set("vq", "hd1080");
-      url.searchParams.set("hd", "1");
 
       url.searchParams.set("showChat", "false");
       url.searchParams.set("autoPlay", "true");
