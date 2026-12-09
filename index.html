@@ -1,192 +1,238 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>캄몬스타즈</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
 
-  <link rel="icon" href="./favicon.png" type="image/png" />
-<link rel="stylesheet" href="common.css" />
-  
+  <title>캄몬스타즈 - 홈페이지 이전 안내</title>
+
+  <link rel="icon" href="./favicon.png" type="image/png">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: linear-gradient(
+        145deg,
+        #101e38,
+        #080f20 65%,
+        #050a14
+      );
+      color: #ffffff;
+      font-family: Pretendard, "Malgun Gothic", sans-serif;
+      word-break: keep-all;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+    }
+
+    .brand {
+      margin-bottom: 28px;
+    }
+
+    .brand-sub {
+      color: #60a5fa;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      margin-bottom: 8px;
+    }
+
+    .brand-name {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .card {
+      background: #111d35;
+      border: 1px solid #263653;
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .notice-label {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 30px;
+      background: #1d365b;
+      color: #93c5fd;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      margin: 22px 0 16px;
+      font-size: 28px;
+      line-height: 1.4;
+      letter-spacing: -1.2px;
+    }
+
+    .description {
+      color: #aabbd5;
+      font-size: 15px;
+      line-height: 1.8;
+      margin-bottom: 26px;
+    }
+
+    .address-box {
+      background: #0b1426;
+      border: 1px solid #263653;
+      border-radius: 12px;
+      padding: 20px 12px;
+      margin-bottom: 18px;
+    }
+
+    .address-label {
+      color: #94a3b8;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .address {
+      color: #93c5fd;
+      font-size: 23px;
+      font-weight: 800;
+    }
+
+    .move-button {
+      display: block;
+      width: 100%;
+      padding: 18px 12px;
+      background: #2563eb;
+      color: #ffffff;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .move-button:hover {
+      background: #3b82f6;
+      transform: translateY(-2px);
+    }
+
+    .bookmark-notice {
+      margin-top: 20px;
+      color: #94a3b8;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .bookmark-notice strong {
+      color: #e2e8f0;
+      font-weight: 600;
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: #64748b;
+      font-size: 12px;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 18px;
+      }
+
+      .card {
+        padding: 28px 18px;
+      }
+
+      .brand-name {
+        font-size: 26px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .address {
+        font-size: 20px;
+      }
+
+      .description {
+        font-size: 14px;
+      }
+
+      .bookmark-notice {
+        font-size: 11px;
+      }
+    }
+  </style>
 </head>
-<body data-page="home">
 
+<body>
 
-<div class="floating-banner">
-  
-  <a href="http://calm-hoxy.vercel.app/" target="_blank">
-    <img src="./banner/banner1.png" alt="배너1">
-  </a>
-  <a href="https://fmcalm.vercel.app/" target="_blank">
-    <img src="./banner/banner2.png" alt="배너2">
-  </a>
-  <a href="https://calm-mstz.vercel.app/" target="_blank">
-    <img src="./banner/banner3.png" alt="배너3">
-  </a>
-  <a href="https://www.fmkorea.com/starcraft/" target="_blank">
-    <img src="./banner/banner4.png" alt="배너4">
-  </a>
-  <a href="https://www.youtube.com//" target="_blank">
-    <img src="./banner/banner5.png" alt="배너5">
-  </a>
-  <a href="https://www.naver.com/" target="_blank">
-    <img src="./banner/banner6.png" alt="배너6">
-  </a>
-  <a href="https://www.sooplive.com/" target="_blank">
-    <img src="./banner/banner0.png" alt="배너7">
-  </a>
-    <a href="https://lazygyu.github.io/roulette/" target="_blank">
-    <img src="./banner/banner8.png" alt="배너9">
-  </a>
-  <a href="https://910map.tistory.com/" target="_blank">
-    <img src="./banner/banner9.png" alt="배너10">
-  </a>
-   <a href="https://scintro.vercel.app/" target="_blank">
-    <img src="./banner/banner11.png" alt="배너11">
-  </a>
-  <a href="jmcup.html" target="_blank">
-    <img src="./banner/banner223.png" alt="K-중만컵">
-  </a>
-  </div>
+  <div class="container">
 
+    <div class="brand">
+      <div class="brand-sub">STARCRAFT CREW</div>
+      <div class="brand-name">CALM MONSTARZ</div>
+    </div>
 
+    <main class="card">
 
-  <div class="app">
-    
-<header class="topbar">
-  <a class="logo" href="index.html"><div>CALM MONSTARZ</div></a>
-  <nav class="nav">
-<a data-page="home" href="index.html">홈</a>
-    <a data-page="members" href="members.html">멤버 정보</a>
-    <a data-page="matchresult" href="matchresult.html">경기 결과</a>
-    <a data-page="playlist" href="playlist.html">영상 모음</a>
-    <a data-page="tiers" href="tier.html">티어표</a>
-    <!-- <a data-page="records" href="records.html">개인전적</a>
-    <a data-page="matches" href="matches.html">상대전적</a> -->
-    <a data-page="matches" href="multiview.html">멀티뷰</a>
-    <a data-page="matches" href="minigame.html">미니게임</a>
-    <button class="theme-button" onclick="toggleTheme()">
-  🌙 모드
-</button>
-    
-  </nav>
-</header>
+      <div class="notice-label">NOTICE</div>
 
-    
-<main id="page-home" class="page">
-  <section class="home-simple">
+      <h1>
+        홈페이지 주소가<br>
+        변경되었습니다!
+      </h1>
 
-    <section class="card hero-main home-brand">
+      <div class="description">
+        안정적인 서비스 제공을 위해<br>
+        홈페이지를 임시 이전하였습니다.
+      </div>
 
-  <div class="brand-left">
-    <div class="brand-logo-box">
+      <div class="address-box">
 
-      <video
-        class="brand-logo-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="auto"
-        poster="./icons/calm_logo.png"
+        <div class="address-label">
+          새로운 홈페이지 주소
+        </div>
+
+        <div class="address">
+          mtszsite.pages.dev
+        </div>
+
+      </div>
+
+      <a
+        href="https://mtszsite.pages.dev/"
+        class="move-button"
       >
-        <source src="./icons/calm_logo.mp4" type="video/mp4">
-      </video>
+        새 홈페이지 바로가기 →
+      </a>
 
-    </div>
-
-    <div>
-      <div class="kicker">
-        <span class="live-dot"></span>
-        STARCRAFT CREW
+      <div class="bookmark-notice">
+        ※ 원활한 이용을 위해 새로운 홈페이지 주소를<br>
+        <strong>반드시 즐겨찾기에 등록해 주세요.</strong>
       </div>
 
-      <h1>캄몬스타즈</h1>
+    </main>
 
-      <p>
-        "아무리 지친 깊은 밤을 지나도 여기 그대와 난, 여전히 푸르다"
-      </p>
+    <div class="footer">
+      © 2026 주니.킨콘. All Rights Reserved.
     </div>
+
   </div>
 
-  <!-- 추가 -->
-  <div class="brand-award">
-    <div class="award-text">
-      2024 Lanette<br>
-      SOOP Starcraft University<br>
-      League Champions
-    </div>
-
-    <img src="./icons/trophy.png" alt="트로피">
-  </div>
-
-</section>
-
-    <!-- <div class="card hero-main home-brand">
-      <div class="brand-logo-box">
-        <video class="brand-logo-video" src="https://i.namu.wiki/i/Jzj9ngXxf3uQLGfTPvp-AmXEZ7QlEVfgotr3TuaTDFXvIDqua3u2jnr7OUymy80G6KMOs1fVH5-2mhaZ_FBmaA.mp4" autoplay muted loop playsinline></video>
-      </div>
-      <div>
-        <div class="kicker"><span class="live-dot"></span> STARCRAFT CREW</div>
-        <h1>캄몬스타즈</h1>
-        <p>"아무리 지친 깊은 밤을 지나도 여기 그대와 난, 여전히 푸르다"</p>
-      </div>
-    </div> -->
-
-    <div class="section-title">
-      <div>
-        <h2>현재 방송 중인 멤버</h2>
-        <span id="liveCount" class="section-sub-count">방송 정보 불러오는 중...</span>
-      </div>
-      <button class="refresh-button" onclick="refreshLiveStatus()">라이브 새로고침</button>
-    </div>
-    <div id="liveList" class="live-grid"></div>
-
-    <div class="card panel">
-      <div class="section-title">
-        <div><h2>방송국 최신 글</h2></div>
-        <!-- <button class="refresh-button" onclick="refreshPostsFromSoop(true)">게시글 새로고침</button> -->
-      </div>
-      <div id="postList" class="post-list vertical-posts"></div>
-      <button id="loadMorePostsButton" class="load-more-button" style="display:none;" onclick="loadMorePosts()">게시글 20개 더 보기</button>
-    </div>
-  </section>
-</main>
-  </div>
-<script type="module" src="app.js"></script>
-<script src="./theme.js?v=3"></script>
 </body>
-<footer class="footer">
-
-  <div class="footer-copy">
-    © 2026 주니.킨콘. All Rights Reserved.
-  </div>
-
-  <div class="footer-links">
-
-    <a
-      href="https://www.sooplive.com/station/joony86"
-      target="_blank"
-      class="footer-icon"
-    >
-      <img
-  src="icons/soop-logo.png"
-  alt="SOOP"
-/>
-    </a>
-
-    <a
-      href="https://www.youtube.com/@kinkonvv"
-      target="_blank"
-      class="footer-icon"
-    >
-      <img
-  src="icons/youtube-logo.png"
-  alt="YouTube"
-/>
-    </a>
-
-  </div>
-
-</footer>
 </html>
